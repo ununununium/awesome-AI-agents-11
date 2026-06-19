@@ -37,6 +37,7 @@ A curated list of awesome AI agents. Open source, application, platform, or reso
 * [Hearth AI](https://www.hearth.ai/) - Agentic Relationship Management.
 * [RCI Agent for MiniWoB++](https://github.com/posgnu/rci-agent) - Language Models can Solve Computer Tasks
 * [babyagi](https://github.com/yoheinakajima/babyagi)  - An AI-powered task management system.
+* [NotFair](https://github.com/nowork-studio/NotFair) - Open-source Claude Code agent skills for SEO, GEO, Google Ads, and Meta Ads; connects to live data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP.
 
 ---
 ## Platforms
